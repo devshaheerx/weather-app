@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .fade-in {
+        animation: fadeIn 0.4s ease forwards;
+      }
+    </style>
+  </head>
+
+  <body class="h-screen flex justify-center items-center">
+    <video
+      autoplay
+      loop
+      muted
+      class="h-screen w-full object-cover absolute top-0 -z-10"
+      src="./vid.mp4"
+    ></video>
+
+    <!-- Card is slightly taller to fit the extra info row -->
+    <div class="w-72 rounded-2xl bg-white/40 backdrop-blur-sm p-4 shadow-lg">
+      <form id="form" class="bg-white/30 p-2 rounded-full flex gap-1 mb-2">
+        <input
+          id="input"
+          type="text"
+          placeholder="search city & country"
+          class="p-1 w-3/4 outline-none bg-transparent placeholder-gray-500 text-sm"
+        />
+        <button class="bg-white px-3 py-1 rounded-full text-sm font-medium shadow-sm hover:bg-gray-50 transition-colors">
+          Search
+        </button>
+      </form>
+
+      <div id="container"></div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
