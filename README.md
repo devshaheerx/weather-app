@@ -22,7 +22,7 @@ A clean and minimal weather app that shows real-time weather data for any city i
 
 1. Clone the repo
 ```bash
-   git clone https://github.com/your-username/weather-app.git
+   git clone https://github.com/devshaheerx/weather-app.git
 ```
 
 2. Get a free API key from [weatherapi.com](https://www.weatherapi.com/)
