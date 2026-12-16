@@ -1,39 +1,56 @@
-# Weather App 🌤️
+# Weather App
 
-A clean and minimal weather app that shows real-time weather data for any city in the world.
+A React app that shows the current weather, the next 24 hours, and a 3-day forecast for any city.
 
 ## Features
 
-- 🔍 Search any city worldwide
-- 🌡️ Current temperature & feels like
-- 💧 Humidity & wind speed
-- 🕐 Local time of the city
-- 🎨 Glassmorphism UI with video background
+- **City search with suggestions**, with full keyboard support
+- **24-hour temperature curve** with night hours and chance of rain
+- **3-day forecast** with each day's temperature range
+- **Use my location**, and a °C / °F switch
+- **Remembers** your last city and unit
+- **The sky changes** with the city's weather and time of day
+- **Responsive and accessible:** works from 320px phones up, with screen-reader labels and reduced-motion support
 
-## Tech Stack
+## Tech stack
 
-- HTML
-- Tailwind CSS (via CDN)
-- Vanilla JavaScript
-- [WeatherAPI](https://www.weatherapi.com/)
-- Font Awesome Icons
+React, Vite, Tailwind CSS, [WeatherAPI](https://www.weatherapi.com/)
 
-## Getting Started
+This is a frontend-only project: the browser calls WeatherAPI directly.
 
-1. Clone the repo
+## Run it locally
+
 ```bash
-   git clone https://github.com/devshaheerx/weather-app.git
+git clone https://github.com/devshaheerx/weather-app.git
+cd weather-app
+npm install
+cp .env.example .env
 ```
 
-2. Get a free API key from [weatherapi.com](https://www.weatherapi.com/)
+Get a free key from [weatherapi.com](https://www.weatherapi.com/) and add it to `.env`:
 
-3. Open `script.js` and replace the placeholder:
-```js
-   const API_KEY = "YOUR_API_KEY_HERE";
+```
+VITE_WEATHER_API_KEY=your_key_here
 ```
 
-4. Open `index.html` in your browser — done!
+Then start the app:
 
-## License
+```bash
+npm run dev
+```
 
-MIT
+Open http://localhost:5173.
+
+## API key
+
+`.env` keeps the key out of GitHub. It does not hide the key from visitors, because Vite puts `VITE_` variables into the browser code. This app uses a free key with no billing attached. A paid key should stay on a backend.
+
+## Project structure
+
+| Path | What it does |
+|---|---|
+| `src/App.jsx` | Holds the state and loads the forecast |
+| `src/components/` | Search bar, current weather, hourly chart, daily forecast, icons |
+| `src/lib/api.js` | Calls to WeatherAPI |
+| `src/lib/weather.js` | Weather groups, units and time formatting |
+| `src/lib/useLocalStorage.js` | Custom hook that remembers a value |
