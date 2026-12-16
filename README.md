@@ -114,7 +114,3 @@ The app can be deployed on any static host. On [Vercel](https://vercel.com/):
 - Portfolio: [shaheer-portfolio-sage.vercel.app](https://shaheer-portfolio-sage.vercel.app)
 - GitHub: [@devshaheerx](https://github.com/devshaheerx)
 - LinkedIn: [syedshaheerahmeddev](https://linkedin.com/in/syedshaheerahmeddev)
-
-## License
-
-MIT
