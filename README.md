@@ -2,6 +2,8 @@
 
 A responsive React app that shows the current weather, the next 24 hours, and a 3-day forecast for any city. The background sky changes with the city's real weather and time of day.
 
+**[Live demo](https://weather-app-three-gamma-32.vercel.app/)**
+
 ## Features
 
 - **City search with suggestions:** matching cities appear as you type, with full keyboard support
